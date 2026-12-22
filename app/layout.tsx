@@ -15,6 +15,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: SITE_URL ? new URL(SITE_URL) : undefined,
+  // Search Console の所有者確認用。消すとサイトマップの自動送信が止まる
+  verification: { google: 'X3AQlBS_Zw-xDdIleEaNSK0YKCequQLDDmmgEZ0x4vQ' },
   title: '探偵事務所 Lupin | 浮気調査・企業調査',
   description:
     '浮気調査から企業調査まで、確かな実績でサポートいたします。無料相談24時間365日対応。',

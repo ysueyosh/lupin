@@ -1,0 +1,26 @@
+name: Search Console 初期設定
+
+# 最初の1回だけ手動で実行する（docs/search-console.md）
+on: workflow_dispatch
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - id: google
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: ${{ vars.GCP_SERVICE_ACCOUNT }}
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/webmasters,https://www.googleapis.com/auth/siteverification
+      - run: node scripts/gsc-setup.mjs
+        env:
+          GSC_ACCESS_TOKEN: ${{ steps.google.outputs.access_token }}
+          GSC_SITE_URL: ${{ vars.GSC_SITE_URL }}

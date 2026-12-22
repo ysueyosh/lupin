@@ -1,0 +1,49 @@
+name: ブログ公開の通知
+
+# main に記事が push されたら、本番への反映を待って検索エンジンに知らせる
+on:
+  push:
+    branches: [main]
+    paths: ['content/blog/**']
+  workflow_dispatch:
+    inputs:
+      base:
+        description: 比較元のコミット（これ以降に追加・更新された記事が対象）
+        default: HEAD~1
+
+permissions:
+  contents: read
+  id-token: write # Google の一時トークンを受け取るために必要
+
+concurrency:
+  group: blog-publish
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+
+      # 鍵ファイルを使わない Workload Identity 連携。変数が未設定なら飛ばす
+      - id: google
+        if: vars.GCP_WIF_PROVIDER != '' && vars.GCP_SERVICE_ACCOUNT != ''
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: ${{ vars.GCP_SERVICE_ACCOUNT }}
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/webmasters
+
+      - run: node scripts/publish-blog.mjs "$BASE" HEAD
+        env:
+          BASE: ${{ inputs.base || github.event.before }}
+          GSC_ACCESS_TOKEN: ${{ steps.google.outputs.access_token }}
+          GSC_SITE_URL: ${{ vars.GSC_SITE_URL }}

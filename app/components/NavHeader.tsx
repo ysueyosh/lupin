@@ -27,7 +27,7 @@ export default function NavHeader({ currentPage }: NavHeaderProps) {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const forceColoredPages = ['/privacy-policy', '/commercial-law', '/contact']; // ←追加
+  const forceColoredPages = ['/privacy-policy', '/commercial-law', '/contact', '/blog']; // ←追加
 
   const isForcedColor = forceColoredPages.includes(currentPage ?? '');
 
@@ -43,6 +43,7 @@ export default function NavHeader({ currentPage }: NavHeaderProps) {
     { label: '相談内容', href: '/recommended-for', action: null },
     { label: '調査の流れ', href: '/flow', action: null },
     { label: '料金', href: '/plan', action: null },
+    { label: 'ブログ', href: '/blog', action: null },
     { label: 'お問い合わせ', href: '/contact', action: null },
   ];
 

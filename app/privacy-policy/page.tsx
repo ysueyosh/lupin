@@ -3,6 +3,7 @@
 import React from 'react';
 import NavHeader from '../components/NavHeader';
 import Footer from '../components/Footer';
+import { COMPANY, COMPANY_ADDRESS } from '../lib/site';
 import Link from 'next/link';
 
 export default function PrivacyPolicy() {
@@ -104,8 +105,8 @@ export default function PrivacyPolicy() {
                   <span className="font-semibold">【責任者】</span> 清水 隆太郎
                 </p>
                 <p>
-                  <span className="font-semibold">【所在地】</span> 〒811-1211
-                  福岡県那珂川市今光2-85
+                  <span className="font-semibold">【所在地】</span> 〒
+                  {COMPANY.postalCode} {COMPANY_ADDRESS}
                 </p>
                 <p>
                   <span className="font-semibold">【メールアドレス】</span>{' '}

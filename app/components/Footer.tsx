@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { COMPANY_ADDRESS } from '../lib/site';
 
 export default function Footer() {
   return (
@@ -10,13 +11,16 @@ export default function Footer() {
           <h3 className="text-white font-bold mb-4">探偵事務所 Lupin</h3>
           <div className="space-y-2 text-sm">
             <p>探偵業届出番号 第90250001号</p>
-            <p>福岡県那珂川市今光2-85</p>
+            <p>{COMPANY_ADDRESS}</p>
             <p>調査地域: 九州全域</p>
           </div>
         </div>
         <div className="flex flex-col md:flex-row justify-between items-center text-sm">
           <p>&copy; 2025 Lupin. All rights reserved.</p>
-          <div className="flex gap-4 mt-4 md:mt-0">
+          <div className="flex flex-wrap justify-center gap-4 mt-4 md:mt-0">
+            <Link href="/blog" className="hover:text-white transition">
+              ブログ
+            </Link>
             <Link
               href="/privacy-policy"
               className="hover:text-white transition"

@@ -1,0 +1,69 @@
+/* 記事本文（Markdown から作られた HTML）の見た目 */
+.prose {
+  color: #1f2937;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+.prose > * + * {
+  margin-top: 1.25em;
+}
+.prose h2,
+.prose h3 {
+  color: #111827;
+  font-weight: 700;
+  line-height: 1.5;
+  scroll-margin-top: 6rem;
+}
+.prose h2 {
+  margin-top: 2.5em;
+  padding-bottom: 0.4em;
+  border-bottom: 2px solid #dc2626;
+  font-size: 1.5rem;
+}
+.prose h3 {
+  margin-top: 2em;
+  font-size: 1.2rem;
+}
+.prose ul,
+.prose ol {
+  padding-left: 1.5em;
+}
+.prose ul {
+  list-style: disc;
+}
+.prose ol {
+  list-style: decimal;
+}
+.prose li + li {
+  margin-top: 0.4em;
+}
+.prose a {
+  color: #b91c1c;
+  text-decoration: underline;
+}
+.prose blockquote {
+  padding: 0.75em 1.25em;
+  background: #f3f4f6;
+  border-radius: 0.5rem;
+}
+.prose img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}
+.prose table {
+  display: block;
+  overflow-x: auto;
+  border-collapse: collapse;
+  overflow-wrap: normal;
+}
+.prose th,
+.prose td {
+  min-width: 7em;
+  padding: 0.5em 0.9em;
+  border: 1px solid #d1d5db;
+  text-align: left;
+}
+.prose th {
+  background: #f3f4f6;
+}

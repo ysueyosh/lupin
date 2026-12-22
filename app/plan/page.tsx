@@ -74,9 +74,10 @@ export default function Plan() {
             <br className="block sm:hidden" />
             一緒に最適な方法を見つけていきます。
           </p>
-          <div className="grid gap-6 mb-10 sm:grid-cols-1 md:grid-cols-3">
+          <div className="grid gap-6 mb-10 md:grid-cols-2">
             {[
               {
+                id: 'pack',
                 title: 'パック料金',
                 badge: '5時間',
                 price: '10万円〜',
@@ -194,6 +195,7 @@ export default function Plan() {
                 ],
               },
               {
+                id: 'simple',
                 title: '簡易調査',
                 badge: '1週間',
                 price: '1万円〜',
@@ -206,6 +208,7 @@ export default function Plan() {
                 ),
               },
               {
+                id: 'standard',
                 title: '通常調査',
                 badge: '60分',
                 price: '1万円〜',
@@ -229,8 +232,11 @@ export default function Plan() {
               },
             ].map((plan, i) => (
               <div
-                key={i}
-                className="p-6 rounded-xl border border-gray-300 bg-white shadow-sm"
+                key={plan.id}
+                id={plan.id}
+                className={`scroll-mt-24 p-6 rounded-xl border border-gray-300 bg-white shadow-sm ${
+                  plan.id === 'pack' ? 'md:col-span-2' : ''
+                }`}
               >
                 {/* タイトル行 */}
                 <div className="flex items-center mb-2">
@@ -257,11 +263,19 @@ export default function Plan() {
                 )}
 
                 {/* アイコン → 金額 */}
-                <div className="space-y-3">
+                <div
+                  className={
+                    plan.id === 'pack'
+                      ? 'space-y-3 md:flex md:items-center md:gap-8 md:space-y-0'
+                      : 'space-y-3'
+                  }
+                >
                   {plan.levels?.map((row, idx) => (
                     <div
                       key={idx}
-                      className="flex justify-between items-center"
+                      className={`flex justify-between items-center ${
+                        plan.id === 'pack' && idx === 1 ? 'md:flex-1' : ''
+                      }`}
                     >
                       <div className="flex gap-1 items-center">
                         {row.icon.map((iconName, i) => {
@@ -308,7 +322,11 @@ export default function Plan() {
                         "
                         ></div>
                       )}
-                      <div className="text-l font-semibold text-gray-900">
+                      <div
+                        className={`text-l font-semibold text-gray-900 ${
+                          plan.id === 'pack' ? 'md:flex-1' : ''
+                        }`}
+                      >
                         {row.price}
                       </div>
                     </div>

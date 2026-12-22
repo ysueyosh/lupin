@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
 import './globals.css';
+import { SITE_URL } from './lib/site';
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -13,6 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: SITE_URL ? new URL(SITE_URL) : undefined,
   title: '探偵事務所 Lupin | 浮気調査・企業調査',
   description:
     '浮気調査から企業調査まで、確かな実績でサポートいたします。無料相談24時間365日対応。',

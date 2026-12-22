@@ -4,6 +4,7 @@ import React from 'react';
 import NavHeader from '../components/NavHeader';
 import Footer from '../components/Footer';
 import Link from 'next/link';
+import { COMPANY, COMPANY_ADDRESS } from '../lib/site';
 
 export default function CommercialLaw() {
   return (
@@ -27,7 +28,10 @@ export default function CommercialLaw() {
               {[
                 { label: '事業者名', value: '探偵事務所 Lupin' },
                 { label: '代表者', value: '清水 隆太郎' },
-                { label: '所在地', value: '〒811-1211 福岡県那珂川市今光2-85' },
+                {
+                  label: '所在地',
+                  value: `〒${COMPANY.postalCode} ${COMPANY_ADDRESS}`,
+                },
                 { label: 'メールアドレス', value: 'メールアドレス' },
                 {
                   label: '探偵業届出',

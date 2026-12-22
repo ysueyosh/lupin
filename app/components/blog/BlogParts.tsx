@@ -41,6 +41,21 @@ export function Breadcrumbs({ items }: { items: Crumb[] }) {
   );
 }
 
+/** パンくずリストのすぐ下に置く、ブログトップへ戻る小さなボタン */
+export function BackToBlog() {
+  return (
+    <div className="-mt-4 mb-8">
+      <Link
+        href="/blog/"
+        className="inline-flex items-center gap-1 rounded-full border border-gray-300 bg-white px-4 py-2 text-xs font-medium text-gray-700 transition hover:border-red-600 hover:text-red-700"
+      >
+        <span aria-hidden="true">←</span>
+        ブログトップへ戻る
+      </Link>
+    </div>
+  );
+}
+
 /** 記事が1本以上あるカテゴリだけを並べる */
 export function CategoryNav({
   current,

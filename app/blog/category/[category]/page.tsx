@@ -1,5 +1,6 @@
 import { notFound } from 'next/navigation';
 import {
+  BackToBlog,
   Breadcrumbs,
   CategoryNav,
   JsonLd,
@@ -49,6 +50,7 @@ export default async function BlogCategoryPage({ params }: Props) {
     <>
       <JsonLd data={[breadcrumbJsonLd(crumbs)]} />
       <Breadcrumbs items={crumbs} />
+      <BackToBlog />
       <h1 className="mb-3 text-3xl font-bold text-gray-900 sm:text-4xl">
         {info.name}
       </h1>

@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import {
+  BackToBlog,
   Breadcrumbs,
   CtaBox,
   JsonLd,
@@ -71,6 +72,7 @@ export default async function BlogPostPage({ params }: Props) {
         ]}
       />
       <Breadcrumbs items={crumbs} />
+      <BackToBlog />
       <div
         className={
           hasToc ? 'lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-10' : ''

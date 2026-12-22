@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { BLOG_CATEGORIES } from '../../lib/blog-categories';
 import type { PostMeta, TocItem } from '../../lib/blog';
-import { categoryPath, type Crumb } from '../../lib/blog-seo';
+import { categoryPath, type Crumb } from '../../lib/seo';
 import { COMPANY } from '../../lib/site';
 import PostCard from './PostCard';
 

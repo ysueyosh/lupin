@@ -10,7 +10,7 @@ import {
   BLOG_TITLE,
   breadcrumbJsonLd,
   pageMetadata,
-} from '../lib/blog-seo';
+} from '../lib/seo';
 
 export const metadata = pageMetadata({
   title: BLOG_TITLE,

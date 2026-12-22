@@ -11,7 +11,7 @@ import {
   breadcrumbJsonLd,
   categoryPath,
   pageMetadata,
-} from '../../../lib/blog-seo';
+} from '../../../lib/seo';
 
 export const dynamicParams = false;
 

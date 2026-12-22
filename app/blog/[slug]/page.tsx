@@ -25,7 +25,7 @@ import {
   pageMetadata,
   postJsonLd,
   postPath,
-} from '../../lib/blog-seo';
+} from '../../lib/seo';
 
 export const dynamicParams = false;
 
@@ -67,7 +67,7 @@ export default async function BlogPostPage({ params }: Props) {
         data={[
           postJsonLd(post),
           breadcrumbJsonLd(crumbs),
-          ...(post.faq.length > 0 ? [faqJsonLd(post)] : []),
+          ...(post.faq.length > 0 ? [faqJsonLd(post.faq)] : []),
         ]}
       />
       <Breadcrumbs items={crumbs} />

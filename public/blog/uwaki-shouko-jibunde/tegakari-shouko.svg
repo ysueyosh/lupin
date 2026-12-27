@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img" aria-labelledby="t d">
+  <title id="t">手がかりと有力な証拠の違い</title>
+  <desc id="d">手がかりは帰宅時間の記録、飲食店のレシート、親しげなLINE。有力な証拠になりやすいものは、ラブホテルに出入りする2人の写真と、性的な関係があったとわかるやり取り。</desc>
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; fill: #1f2937; }
+    .head { font-size: 30px; font-weight: 700; fill: #111827; }
+    .label { font-size: 26px; font-weight: 700; }
+    .item { font-size: 21px; }
+    .white { font-size: 26px; font-weight: 700; fill: #ffffff; }
+    .note { font-size: 19px; fill: #6b7280; }
+  </style>
+  <rect width="800" height="430" rx="16" fill="#ffffff"/>
+  <text x="400" y="56" text-anchor="middle" class="head">手がかりと有力な証拠の違い</text>
+  <rect x="30" y="90" width="355" height="270" rx="12" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+  <rect x="30" y="90" width="355" height="60" rx="12" fill="#6b7280"/>
+  <text x="207.5" y="130" text-anchor="middle" class="white">手がかり</text>
+  <text x="207.5" y="200" text-anchor="middle" class="item">帰宅時間の記録</text>
+  <text x="207.5" y="250" text-anchor="middle" class="item">飲食店のレシート</text>
+  <text x="207.5" y="300" text-anchor="middle" class="item">親しげなLINE</text>
+  <rect x="415" y="90" width="355" height="270" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+  <rect x="415" y="90" width="355" height="60" rx="12" fill="#dc2626"/>
+  <text x="592.5" y="130" text-anchor="middle" class="white">有力な証拠になりやすい</text>
+  <text x="592.5" y="196" text-anchor="middle" class="item">ラブホテルに出入りする</text>
+  <text x="592.5" y="226" text-anchor="middle" class="item">2人の写真</text>
+  <text x="592.5" y="284" text-anchor="middle" class="item">性的な関係があったと</text>
+  <text x="592.5" y="314" text-anchor="middle" class="item">わかるやり取り</text>
+  <text x="400" y="402" text-anchor="middle" class="note">※ 証拠として十分かどうかは、状況によって変わります</text>
+</svg>

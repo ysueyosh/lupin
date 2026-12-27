@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 478" role="img" aria-labelledby="t d">
+  <title id="t">迷ったときの相談先の選び方</title>
+  <desc id="d">離婚や慰謝料の見通しを知りたいなら弁護士、誰と会っているのか事実を確かめたいなら探偵、暴力を受けているときや身の危険を感じるときは警察（110番）やDV相談ナビ #8008。</desc>
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; fill: #1f2937; }
+    .head { font-size: 30px; font-weight: 700; fill: #111827; }
+    .label { font-size: 26px; font-weight: 700; }
+    .item { font-size: 21px; }
+    .white { font-size: 26px; font-weight: 700; fill: #ffffff; }
+    .note { font-size: 19px; fill: #6b7280; }
+  </style>
+  <rect width="800" height="478" rx="16" fill="#ffffff"/>
+  <text x="400" y="56" text-anchor="middle" class="head">迷ったときの相談先の選び方</text>
+  <rect x="30" y="90" width="370" height="104" rx="12" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+  <text x="215" y="135" text-anchor="middle" class="item">離婚や慰謝料の</text>
+  <text x="215" y="167" text-anchor="middle" class="item">見通しを知りたい</text>
+  <path d="M412 142 H446" stroke="#9ca3af" stroke-width="4"/>
+  <path d="M442 130 L460 142 L442 154 Z" fill="#9ca3af"/>
+  <rect x="472" y="90" width="298" height="104" rx="12" fill="#6b7280"/>
+  <text x="621" y="151" text-anchor="middle" class="white">弁護士</text>
+  <rect x="30" y="214" width="370" height="104" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+  <text x="215" y="259" text-anchor="middle" class="item">誰と会っているのか</text>
+  <text x="215" y="291" text-anchor="middle" class="item">事実を確かめたい</text>
+  <path d="M412 266 H446" stroke="#9ca3af" stroke-width="4"/>
+  <path d="M442 254 L460 266 L442 278 Z" fill="#9ca3af"/>
+  <rect x="472" y="214" width="298" height="104" rx="12" fill="#dc2626"/>
+  <text x="621" y="275" text-anchor="middle" class="white">探偵</text>
+  <rect x="30" y="338" width="370" height="104" rx="12" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+  <text x="215" y="383" text-anchor="middle" class="item">暴力を受けている</text>
+  <text x="215" y="415" text-anchor="middle" class="item">身の危険を感じる</text>
+  <path d="M412 390 H446" stroke="#9ca3af" stroke-width="4"/>
+  <path d="M442 378 L460 390 L442 402 Z" fill="#9ca3af"/>
+  <rect x="472" y="338" width="298" height="104" rx="12" fill="#6b7280"/>
+  <text x="621" y="383" text-anchor="middle" class="white">警察（110番）</text>
+  <text x="621" y="419" text-anchor="middle" class="white">DV相談ナビ #8008</text>
+</svg>

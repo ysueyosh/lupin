@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-labelledby="t d">
+  <title id="t">時間制とパック料金の比較</title>
+  <desc id="d">調査員2名と車両で10時間（2回）調べた場合、時間制は30万円から、パック料金は20万円から。</desc>
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; fill: #1f2937; }
+    .head { font-size: 30px; font-weight: 700; fill: #111827; }
+    .cond { font-size: 22px; fill: #4b5563; }
+    .label { font-size: 26px; font-weight: 700; }
+    .sub { font-size: 19px; fill: #6b7280; }
+    .val { font-size: 30px; font-weight: 700; fill: #ffffff; }
+    .note { font-size: 19px; fill: #6b7280; }
+  </style>
+  <rect width="800" height="400" rx="16" fill="#ffffff"/>
+  <text x="400" y="56" text-anchor="middle" class="head">時間制とパック料金の比べ方</text>
+  <text x="400" y="94" text-anchor="middle" class="cond">調査員2名＋車両で、10時間（5時間×2回）調べた場合</text>
+
+  <!-- 時間制 -->
+  <text x="40" y="160" class="label">時間制</text>
+  <text x="40" y="188" class="sub">1時間3万円〜</text>
+  <rect x="210" y="128" width="550" height="64" rx="8" fill="#9ca3af"/>
+  <text x="740" y="171" text-anchor="end" class="val">30万円〜</text>
+
+  <!-- パック料金 -->
+  <text x="40" y="268" class="label">パック料金</text>
+  <text x="40" y="296" class="sub">10時間20万円〜</text>
+  <rect x="210" y="236" width="367" height="64" rx="8" fill="#dc2626"/>
+  <text x="557" y="279" text-anchor="end" class="val">20万円〜</text>
+
+  <text x="400" y="358" text-anchor="middle" class="note">※ Lupin の料金表の金額で計算しています</text>
+  <text x="400" y="384" text-anchor="middle" class="note">実際の金額は、ご相談のうえでお見積もりします</text>
+</svg>

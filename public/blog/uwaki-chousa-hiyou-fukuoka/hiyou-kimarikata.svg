@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" role="img" aria-labelledby="t d">
+  <title id="t">浮気調査の費用の決まり方</title>
+  <desc id="d">1時間の料金と1回の調査時間と調査の回数をかけたものが総額になる。例：パック料金の1時間2万円、5時間、2回で20万円から。</desc>
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; fill: #1f2937; }
+    .head { font-size: 30px; font-weight: 700; fill: #111827; }
+    .label { font-size: 26px; font-weight: 700; }
+    .sub { font-size: 20px; fill: #4b5563; }
+    .ex { font-size: 24px; font-weight: 700; fill: #b91c1c; }
+    .op { font-size: 44px; font-weight: 700; fill: #9ca3af; }
+    .total { font-size: 32px; font-weight: 700; fill: #ffffff; }
+    .totalsub { font-size: 22px; fill: #ffffff; }
+    .note { font-size: 19px; fill: #6b7280; }
+  </style>
+  <rect width="800" height="470" rx="16" fill="#ffffff"/>
+  <text x="400" y="56" text-anchor="middle" class="head">浮気調査の費用の決まり方</text>
+
+  <!-- 1時間の料金 -->
+  <rect x="30" y="90" width="210" height="170" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+  <text x="135" y="140" text-anchor="middle" class="label">1時間の料金</text>
+  <text x="135" y="174" text-anchor="middle" class="sub">人数・車両で変わる</text>
+  <text x="135" y="228" text-anchor="middle" class="ex">例）2万円〜</text>
+
+  <text x="270" y="190" text-anchor="middle" class="op">×</text>
+
+  <!-- 1回の調査時間 -->
+  <rect x="300" y="90" width="200" height="170" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+  <text x="400" y="140" text-anchor="middle" class="label">1回の時間</text>
+  <text x="400" y="174" text-anchor="middle" class="sub">何時間調べるか</text>
+  <text x="400" y="228" text-anchor="middle" class="ex">例）5時間</text>
+
+  <text x="530" y="190" text-anchor="middle" class="op">×</text>
+
+  <!-- 調査の回数 -->
+  <rect x="560" y="90" width="210" height="170" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+  <text x="665" y="140" text-anchor="middle" class="label">調査の回数</text>
+  <text x="665" y="174" text-anchor="middle" class="sub">何日に分けるか</text>
+  <text x="665" y="228" text-anchor="middle" class="ex">例）2回</text>
+
+  <!-- 矢印 -->
+  <path d="M400 276 L400 312" stroke="#9ca3af" stroke-width="4"/>
+  <path d="M386 304 L400 322 L414 304 Z" fill="#9ca3af"/>
+
+  <!-- 総額 -->
+  <rect x="190" y="332" width="420" height="92" rx="12" fill="#dc2626"/>
+  <text x="400" y="372" text-anchor="middle" class="total">総額　20万円〜</text>
+  <text x="400" y="406" text-anchor="middle" class="totalsub">（パック料金10時間の場合）</text>
+
+  <text x="400" y="456" text-anchor="middle" class="note">※ Lupin のパック料金（調査員2名＋車両）で計算した例です</text>
+</svg>

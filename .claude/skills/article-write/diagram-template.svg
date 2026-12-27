@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-labelledby="t d">
+  <!-- ブログ記事用の図のひな形。中身を差しかえ、高さ（viewBox と背景の height）を中身に合わせる -->
+  <title id="t">図のタイトル</title>
+  <desc id="d">図の内容を文章で書く（数字も入れる）</desc>
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; fill: #1f2937; }
+    .head { font-size: 30px; font-weight: 700; fill: #111827; }
+    .label { font-size: 26px; font-weight: 700; }
+    .sub { font-size: 20px; fill: #4b5563; }
+    .ex { font-size: 24px; font-weight: 700; fill: #b91c1c; }
+    .white { font-size: 30px; font-weight: 700; fill: #ffffff; }
+    .note { font-size: 19px; fill: #6b7280; }
+  </style>
+  <rect width="800" height="400" rx="16" fill="#ffffff"/>
+  <text x="400" y="56" text-anchor="middle" class="head">図のタイトル</text>
+
+  <!-- 薄い赤の箱（並べるもの） -->
+  <rect x="40" y="100" width="340" height="150" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+  <text x="210" y="155" text-anchor="middle" class="label">ラベル</text>
+  <text x="210" y="190" text-anchor="middle" class="sub">補足の説明</text>
+  <text x="210" y="228" text-anchor="middle" class="ex">例）数字</text>
+
+  <!-- 赤い箱（結論・強調） -->
+  <rect x="420" y="100" width="340" height="150" rx="12" fill="#dc2626"/>
+  <text x="590" y="185" text-anchor="middle" class="white">強調したいこと</text>
+
+  <!-- 下向きの矢印（流れを示すとき） -->
+  <path d="M400 266 L400 300" stroke="#9ca3af" stroke-width="4"/>
+  <path d="M386 292 L400 310 L414 292 Z" fill="#9ca3af"/>
+
+  <text x="400" y="370" text-anchor="middle" class="note">※ 注記（数字の出どころなど）</text>
+</svg>

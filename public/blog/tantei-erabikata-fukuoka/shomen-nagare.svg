@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-labelledby="t d">
+  <title id="t">探偵との契約で交わす書面の流れ</title>
+  <desc id="d">契約の前に、依頼者は探偵から重要事項の書面を受け取り、説明を聞く。依頼者は探偵に誓約書を渡す。納得してから契約し、契約の後に探偵から契約内容の書面を受け取る。</desc>
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; fill: #1f2937; }
+    .head { font-size: 30px; font-weight: 700; fill: #111827; }
+    .label { font-size: 26px; font-weight: 700; }
+    .sub { font-size: 20px; fill: #4b5563; }
+    .ex { font-size: 24px; font-weight: 700; fill: #b91c1c; }
+    .white { font-size: 30px; font-weight: 700; fill: #ffffff; }
+    .note { font-size: 19px; fill: #6b7280; }
+  </style>
+  <rect width="800" height="640" rx="16" fill="#ffffff"/>
+  <text x="400" y="56" text-anchor="middle" class="head">探偵との契約で交わす書面の流れ</text>
+  <rect x="40" y="90" width="720" height="100" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+  <text x="125" y="149" text-anchor="middle" class="label" style="fill:#b91c1c">契約の前</text>
+  <text x="220" y="134" class="label">重要事項の書面を受け取る</text>
+  <text x="220" y="168" class="sub">探偵 → 依頼者　内容の説明も聞く</text>
+  <path d="M400 194 L400 210" stroke="#9ca3af" stroke-width="4"/>
+  <path d="M386 208 L400 224 L414 208 Z" fill="#9ca3af"/>
+  <rect x="40" y="230" width="720" height="100" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+  <text x="125" y="289" text-anchor="middle" class="label" style="fill:#b91c1c">契約の前</text>
+  <text x="220" y="274" class="label">誓約書を渡す</text>
+  <text x="220" y="308" class="sub">依頼者 → 探偵　結果を違法なことに使わない約束</text>
+  <path d="M400 334 L400 350" stroke="#9ca3af" stroke-width="4"/>
+  <path d="M386 348 L400 364 L414 348 Z" fill="#9ca3af"/>
+  <rect x="40" y="370" width="720" height="100" rx="12" fill="#dc2626"/>
+  <text x="125" y="429" text-anchor="middle" class="label" style="fill:#ffffff">契約</text>
+  <text x="220" y="414" class="label" style="fill:#ffffff">内容に納得してから契約する</text>
+  <text x="220" y="448" class="sub" style="fill:#ffffff">わからない点は、ここまでに質問する</text>
+  <path d="M400 474 L400 490" stroke="#9ca3af" stroke-width="4"/>
+  <path d="M386 488 L400 504 L414 488 Z" fill="#9ca3af"/>
+  <rect x="40" y="510" width="720" height="100" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+  <text x="125" y="569" text-anchor="middle" class="label" style="fill:#b91c1c">契約の後</text>
+  <text x="220" y="554" class="label">契約内容の書面を受け取る</text>
+  <text x="220" y="588" class="sub">探偵 → 依頼者　期間・方法・金額などを確認</text>
+</svg>

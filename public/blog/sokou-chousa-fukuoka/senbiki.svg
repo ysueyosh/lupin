@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 655" role="img" aria-labelledby="t d">
+  <title id="t">素行調査を頼む前に確かめる2つのこと</title>
+  <desc id="d">まず調べ方に、無断ログインや無断の立ち入りなどの問題がないかを見る。次に結果の使い道に、つきまとい、違法な差別、脅しなどの問題がないかを見る。どちらも問題がなければ探偵に相談し、1つでも当てはまれば依頼しない。</desc>
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; fill: #1f2937; }
+    .head { font-size: 30px; font-weight: 700; fill: #111827; }
+    .label { font-size: 26px; font-weight: 700; }
+    .sub { font-size: 21px; fill: #4b5563; }
+    .white { font-size: 26px; font-weight: 700; fill: #ffffff; }
+    .note { font-size: 19px; fill: #6b7280; }
+  </style>
+  <rect width="800" height="655" rx="16" fill="#ffffff"/>
+  <text x="400" y="56" text-anchor="middle" class="head">頼む前に確かめる2つのこと</text>
+  <rect x="40" y="90" width="460" height="130" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+  <text x="270" y="145" text-anchor="middle" class="label">① 調べ方</text>
+  <text x="270" y="185" text-anchor="middle" class="sub">無断ログイン・無断の立ち入りなど</text>
+  <path d="M270 232 L270 264" stroke="#9ca3af" stroke-width="4"/>
+  <path d="M256 258 L270 276 L284 258 Z" fill="#9ca3af"/>
+  <text x="296" y="262" text-anchor="start" class="sub">問題なし</text>
+  <path d="M508 155 L548 155" stroke="#9ca3af" stroke-width="4"/>
+  <path d="M542 141 L560 155 L542 169 Z" fill="#9ca3af"/>
+  <rect x="40" y="290" width="460" height="130" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+  <text x="270" y="345" text-anchor="middle" class="label">② 結果の使い道</text>
+  <text x="270" y="385" text-anchor="middle" class="sub">つきまとい・違法な差別・脅しなど</text>
+  <path d="M270 432 L270 464" stroke="#9ca3af" stroke-width="4"/>
+  <path d="M256 458 L270 476 L284 458 Z" fill="#9ca3af"/>
+  <text x="296" y="462" text-anchor="start" class="sub">問題なし</text>
+  <path d="M508 355 L548 355" stroke="#9ca3af" stroke-width="4"/>
+  <path d="M542 341 L560 355 L542 369 Z" fill="#9ca3af"/>
+  <rect x="570" y="90" width="190" height="330" rx="12" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+  <text x="665" y="225" text-anchor="middle" class="sub">1つでも</text>
+  <text x="665" y="255" text-anchor="middle" class="sub">当てはまれば</text>
+  <text x="665" y="300" text-anchor="middle" class="label">依頼しない</text>
+  <rect x="40" y="490" width="460" height="90" rx="12" fill="#dc2626"/>
+  <text x="270" y="545" text-anchor="middle" class="white">探偵に相談する</text>
+  <text x="400" y="625" text-anchor="middle" class="note">※ 判断に迷うときは、弁護士に確認してください</text>
+
+</svg>
